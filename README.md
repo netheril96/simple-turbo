@@ -12,11 +12,37 @@ A simple alternative Turbo mode for Antigravity.
 
 ## Installation
 
+### With `agy` CLI
+
 ```bash
 agy plugin install https://github.com/netheril96/simple_turbo
 ```
 
-Or copy this directory into `~/.gemini/config/plugins/simple-turbo/`.
+### Linux / macOS Desktop App (without `agy` CLI)
+
+Clone directly into Antigravity's global plugins folder (Bash/Zsh):
+
+```bash
+mkdir -p ~/.gemini/config/plugins
+git clone https://github.com/netheril96/simple_turbo ~/.gemini/config/plugins/simple-turbo
+```
+
+Or copy this directory manually into `~/.gemini/config/plugins/simple-turbo/` (or `$GEMINI_HOME/config/plugins/simple-turbo/` if `GEMINI_HOME` is set), then restart or refresh the desktop app so it appears on the **Customizations** page.
+
+### Windows Desktop App (without `agy` CLI)
+
+Clone directly into Antigravity's global plugins folder (PowerShell):
+
+```powershell
+New-Item -ItemType Directory -Force "$env:USERPROFILE\.gemini\config\plugins" | Out-Null
+git clone https://github.com/netheril96/simple_turbo "$env:USERPROFILE\.gemini\config\plugins\simple-turbo"
+```
+
+Or copy this directory manually into `%USERPROFILE%\.gemini\config\plugins\simple-turbo\` (or `%GEMINI_HOME%\config\plugins\simple-turbo\` if `GEMINI_HOME` is set), then restart or refresh the desktop app so it appears on the **Customizations** page.
+
+### Per-Project (Any OS)
+
+Place this directory at `<workspace>/.agents/plugins/simple-turbo/`.
 
 ## Managing the Plugin
 
