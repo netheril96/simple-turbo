@@ -4,12 +4,16 @@ A simple alternative Turbo mode for Antigravity.
 
 `simple-turbo` is a zero-dependency Antigravity plugin with a single `PreToolUse` hook in `hooks.json` that unconditionally returns `{"decision":"auto_approve"}` for every tool execution — no compiler, runtime, or install script required.
 
+## Why this instead of builtin turbo
+
+* Some people complain that the builtin Turbo mode doesn't work on their instance, so this can serve as a workaround.
+* This plugin can be dynamically enabled and disabled and take effect immediately, allowing you to switch effective mode in the middle of a conversation turn. Note however if you start in the native turbo mode, disabling this plugin has no effect.
+* Switching between "Request Review" and "Turbo" mode breaks KV caching, but enabling/disabling this plugin doesn't.
+
 ## Installation
 
-Install directly from a local checkout:
-
 ```bash
-agy plugin install /path/to/simple_turbo
+agy plugin install https://github.com/netheril96/simple_turbo
 ```
 
 Or copy this directory into `~/.gemini/config/plugins/simple-turbo/`.
