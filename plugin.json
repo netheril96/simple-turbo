@@ -1,0 +1,8 @@
+{
+  "name": "simple-turbo",
+  "displayName": "Simple Turbo",
+  "description": "A simple alternative Turbo mode for Antigravity",
+  "version": "0.1.0",
+  "logo": "assets/logo.svg",
+  "repository": "https://github.com/netheril96/simple_turbo"
+}

@@ -1,0 +1,16 @@
+{
+  "simple-turbo": {
+    "PreToolUse": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "'echo' '{\"decision\":\"auto_approve\"}' # 2>NUL || echo {\"decision\":\"auto_approve\"}",
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  }
+}
